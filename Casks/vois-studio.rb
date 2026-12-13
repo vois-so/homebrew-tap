@@ -1,6 +1,6 @@
 cask "vois-studio" do
-  version "2.6.5"
-  sha256 "7ef02f5f59492d76a4adff1727093ccd8139a09ae45bb37a8e8a1f446f47a56a"
+  version "2.7.0"
+  sha256 "e329f747140edcdd13238419b7aee00f260e854068e6904eceb106d280575cf9"
 
   url "https://cdn.vois.so/releases/production/v#{version}/Vois_#{version}_aarch64.dmg"
   name "Vois Studio"
